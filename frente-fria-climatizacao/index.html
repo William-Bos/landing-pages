@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frente Fria Climatização · Ar-condicionado em Campinas</title>
+    <meta name="description" content="Instalação, limpeza e conserto de ar-condicionado em Campinas. Calcule os BTUs do seu cômodo e receba o preço fechado antes da visita. Empresa fictícia, página de demonstração." />
+    <meta name="theme-color" content="#0f2a3d" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="demo-faixa" role="note">Página de demonstração. A Frente Fria Climatização é uma empresa fictícia.</div>
+
+    <header class="topo">
+      <a class="marca" href="#" aria-label="Frente Fria Climatização, início">
+        <svg class="marca-simbolo" viewBox="0 0 48 20" aria-hidden="true"><path d="M2 15 Q14 4 24 10 T46 6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M8 11.6 l4.2-4.4 1.8 5.6z M20 8.4 l5.2-2 -.6 5.8z M33 9.6 l5.4-3.6 .4 5.9z" fill="currentColor"/></svg>
+        <span><strong>Frente Fria</strong> Climatização</span>
+      </a>
+      <nav class="topo-links" aria-label="Seções">
+        <a href="#calculo">Calcular BTUs</a>
+        <a href="#precos">Preços</a>
+        <a href="#instalacao">Como funciona</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="botao botao-escuro topo-botao" href="#calculo"><span class="so-desktop">Pedir orçamento</span><span class="so-mobile">Orçamento</span></a>
+    </header>
+
+    <main>
+      <section class="mapa-hero" aria-labelledby="titulo">
+        <div class="hero-coluna">
+        <div class="hero-texto">
+          <h1 id="titulo">Ar-condicionado instalado em até 3 dias, com o preço fechado antes da visita</h1>
+          <p class="hero-sub">Diga o tamanho do cômodo e a gente calcula a potência certa. O orçamento chega no seu WhatsApp com o valor final, sem surpresa na hora da instalação.</p>
+          <div class="hero-acoes">
+            <a class="botao botao-escuro" href="#calculo">Calcular meu cômodo</a>
+            <a class="link-seco" href="#precos">Ver a tabela de preços</a>
+          </div>
+        </div>
+
+        <form class="previsao" id="calculo" aria-labelledby="previsao-titulo" novalidate>
+          <div class="previsao-cabeca">
+            <h2 id="previsao-titulo">Previsão para o seu cômodo</h2>
+            <p>Regra usada por instaladores. Serve de ponto de partida, a visita confirma.</p>
+          </div>
+
+          <div class="campo">
+            <label for="area">Área do cômodo</label>
+            <div class="campo-area">
+              <input id="area" name="area" type="range" min="6" max="60" step="1" value="14" />
+              <output id="area-saida" for="area">14 m²</output>
+            </div>
+          </div>
+
+          <fieldset class="campo">
+            <legend>Bate sol da tarde nesse cômodo?</legend>
+            <div class="segmentado">
+              <label><input type="radio" name="sol" value="nao" checked /><span>Não</span></label>
+              <label><input type="radio" name="sol" value="sim" /><span>Sim</span></label>
+            </div>
+          </fieldset>
+
+          <div class="campo-dupla">
+            <div class="campo">
+              <span class="rotulo" id="pessoas-rotulo">Pessoas no cômodo</span>
+              <div class="contador" role="group" aria-labelledby="pessoas-rotulo">
+                <button type="button" data-alvo="pessoas" data-passo="-1" aria-label="Menos uma pessoa">−</button>
+                <output id="pessoas" aria-live="polite">2</output>
+                <button type="button" data-alvo="pessoas" data-passo="1" aria-label="Mais uma pessoa">+</button>
+              </div>
+            </div>
+            <div class="campo">
+              <span class="rotulo" id="aparelhos-rotulo">TV, PC ou geladeira</span>
+              <div class="contador" role="group" aria-labelledby="aparelhos-rotulo">
+                <button type="button" data-alvo="aparelhos" data-passo="-1" aria-label="Menos um aparelho">−</button>
+                <output id="aparelhos" aria-live="polite">1</output>
+                <button type="button" data-alvo="aparelhos" data-passo="1" aria-label="Mais um aparelho">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="resultado" aria-live="polite">
+            <p class="resultado-rotulo">Aparelho indicado</p>
+            <p class="resultado-numero"><span id="btu-indicado">9.000</span> <small>BTU/h</small></p>
+            <p class="resultado-conta" id="btu-conta">Conta: 14 m² × 600 + 1 aparelho × 600 = 9.000 BTU/h</p>
+            <ol class="escala" id="escala" aria-label="Tamanhos de aparelho"></ol>
+          </div>
+
+          <a class="botao botao-frio" id="pedir" href="#" target="_blank" rel="noopener">Pedir orçamento para 9.000 BTU</a>
+          <p class="previsao-nota">Abre o WhatsApp com as medidas já escritas. Nesta demonstração, você escolhe o contato.</p>
+        </form>
+        </div>
+
+        <div class="mapa">
+          <div class="mapa-area">
+          <svg aria-hidden="true" viewBox="460 0 740 720" preserveAspectRatio="xMidYMid meet">
+            <defs>
+              <pattern id="relevo" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+                <line x1="0" y1="0" x2="0" y2="14" stroke="#0f2a3d" stroke-opacity=".05" stroke-width="1" />
+              </pattern>
+              <clipPath id="municipio"><path d="M548 74 L640 52 L700 22 L790 38 L870 14 L960 30 L1040 22 L1110 58 L1172 112 L1160 190 L1186 262 L1168 340 L1182 420 L1150 500 L1166 572 L1118 640 L1040 676 L960 700 L880 686 L790 706 L700 690 L610 700 L540 660 L500 590 L512 520 L478 450 L496 380 L470 300 L500 230 L488 160 Z" /></clipPath>
+            </defs>
+            <g clip-path="url(#municipio)">
+            
+            <g class="bairros" stroke="#f6f3ea" stroke-width="3" stroke-linejoin="round">
+              <path d="M640 40 L860 20 L930 150 L820 230 L690 200 Z" fill="#f2b37a" />
+              <path d="M860 20 L1200 0 L1200 210 L930 150 Z" fill="#f4c592" />
+              <path d="M690 200 L820 230 L930 150 L1010 330 L860 380 L720 330 Z" fill="#ec9862" />
+              <path d="M930 150 L1200 210 L1200 430 L1010 330 Z" fill="#f2b37a" />
+              <path d="M720 330 L860 380 L1010 330 L1060 520 L880 590 L740 500 Z" fill="#e47e4d" />
+              <path d="M1010 330 L1200 430 L1200 720 L1060 520 Z" fill="#ec9862" />
+              <path d="M740 500 L880 590 L1060 520 L1200 720 L760 720 Z" fill="#dc6a3e" />
+              <path d="M520 420 L720 330 L740 500 L760 720 L470 720 Z" fill="#e47e4d" />
+              <path d="M560 140 L690 200 L720 330 L520 420 L480 260 Z" fill="#f2b37a" />
+            </g>
+            <rect x="460" width="740" height="720" fill="url(#relevo)" />
+            <path class="rodovia" d="M600 720 C 680 560 760 470 880 400 S 1100 250 1200 230" fill="none" stroke="#f6f3ea" stroke-width="6" />
+            <path class="rodovia" d="M520 0 C 600 120 700 230 780 300 S 960 470 1200 560" fill="none" stroke="#f6f3ea" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round" />
+            </g>
+            <path d="M548 74 L640 52 L700 22 L790 38 L870 14 L960 30 L1040 22 L1110 58 L1172 112 L1160 190 L1186 262 L1168 340 L1182 420 L1150 500 L1166 572 L1118 640 L1040 676 L960 700 L880 686 L790 706 L700 690 L610 700 L540 660 L500 590 L512 520 L478 450 L496 380 L470 300 L500 230 L488 160 Z" fill="none" stroke="#13212b" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="6 5" />
+            <g class="frente">
+              <path id="linha-frente" d="M380 720 C 470 560 520 420 640 330 S 900 120 1200 70" fill="none" stroke="#1d5a8c" stroke-width="5" />
+              <g fill="#1d5a8c">
+                <path d="M452 600 l26 -20 6 30z" />
+                <path d="M512 468 l28 -14 0 31z" />
+                <path d="M596 368 l30 -6 -6 30z" />
+                <path d="M700 290 l29 -4 -10 28z" />
+                <path d="M806 222 l29 -4 -10 28z" />
+                <path d="M916 160 l30 -2 -12 28z" />
+                <path d="M1030 112 l30 -1 -13 27z" />
+              </g>
+            </g>
+          </svg>
+          <ul class="temperaturas">
+            <li style="--x: 42%; --y: 15%"><span>Barão Geraldo</span><b>31°</b></li>
+            <li style="--x: 81%; --y: 14%"><span>Sousas</span><b>30°</b></li>
+            <li style="--x: 51%; --y: 37%"><span>Taquaral</span><b>32°</b></li>
+            <li style="--x: 86%; --y: 44%"><span>Cambuí</span><b>33°</b></li>
+            <li style="--x: 59%; --y: 62%"><span>Centro</span><b>34°</b></li>
+            <li style="--x: 22%; --y: 78%"><span>Campo Grande</span><b>35°</b></li>
+            <li style="--x: 73%; --y: 86%"><span>Ouro Verde</span><b>34°</b></li>
+          </ul>
+          </div>
+          <p class="mapa-legenda">Temperaturas ilustrativas. Todos os bairros no mapa são atendidos sem taxa de deslocamento.</p>
+        </div>
+      </section>
+
+      <section class="secao" id="precos" aria-labelledby="precos-titulo">
+        <div class="secao-cabeca">
+          <h2 id="precos-titulo">Tabela de preços</h2>
+          <p>Valores para Campinas com material básico incluso (até 3 metros de tubulação, suporte e dreno). Passou disso, o metro extra sai por R$ 90 e aparece no orçamento antes de você aprovar.</p>
+        </div>
+        <table class="tabela">
+          <thead>
+            <tr><th scope="col">Serviço</th><th scope="col">Inclui</th><th scope="col" class="num">A partir de</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Instalação split 9.000 a 12.000 BTU</th><td>Suporte, 3 m de tubulação, vácuo e teste de pressão</td><td class="num">R$ 590</td></tr>
+            <tr><th scope="row">Instalação split 18.000 a 24.000 BTU</th><td>O mesmo, com tubulação de bitola maior</td><td class="num">R$ 790</td></tr>
+            <tr><th scope="row">Limpeza completa</th><td>Desmontagem, lavagem da serpentina e da bandeja</td><td class="num">R$ 220</td></tr>
+            <tr><th scope="row">Higienização com bactericida</th><td>Limpeza completa mais aplicação no evaporador</td><td class="num">R$ 280</td></tr>
+            <tr><th scope="row">Carga de gás</th><td>Procura do vazamento antes de completar</td><td class="num">R$ 350</td></tr>
+            <tr><th scope="row">Visita para conserto</th><td>Diagnóstico. O valor é descontado se você fizer o serviço</td><td class="num">R$ 120</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="secao secao-faixa" id="instalacao" aria-labelledby="instalacao-titulo">
+        <div class="secao-cabeca">
+          <h2 id="instalacao-titulo">Do pedido ao ar gelando</h2>
+          <p>A instalação leva de 3 a 5 horas. O resto do prazo é para combinar um horário que caiba na sua semana.</p>
+        </div>
+        <ol class="linha-tempo">
+          <li><span class="quando">Hoje</span><h3>Você manda as medidas</h3><p>Pela calculadora ou por foto do cômodo. Respondemos em até 1 hora no horário comercial.</p></li>
+          <li><span class="quando">Em até 1 dia</span><h3>Orçamento fechado</h3><p>Valor final por escrito, com a metragem de tubulação e o lugar da condensadora já definidos.</p></li>
+          <li><span class="quando">Em até 3 dias</span><h3>Instalação</h3><p>Dois técnicos, lona no chão e furo com coletor de pó. Saímos com o aparelho ligado e testado.</p></li>
+          <li><span class="quando">Por 90 dias</span><h3>Garantia do serviço</h3><p>Pingou, fez barulho ou não gelou como devia, voltamos sem custo.</p></li>
+        </ol>
+      </section>
+
+      <section class="secao" id="duvidas" aria-labelledby="duvidas-titulo">
+        <div class="secao-cabeca">
+          <h2 id="duvidas-titulo">Dúvidas comuns</h2>
+        </div>
+        <div class="duvidas">
+          <details>
+            <summary>Vocês vendem o aparelho?</summary>
+            <p>Não. Você compra onde achar melhor preço e a gente instala. Se quiser, indicamos dois ou três modelos para o tamanho do seu cômodo antes da compra.</p>
+          </details>
+          <details>
+            <summary>Instalar sozinho ou com a loja tira a garantia do fabricante?</summary>
+            <p>A maioria dos fabricantes exige instalação feita por técnico qualificado. Entregamos nota fiscal do serviço com o modelo e o número de série, que é o que a assistência pede.</p>
+          </details>
+          <details>
+            <summary>Moro em apartamento. Precisa de autorização do condomínio?</summary>
+            <p>Quase sempre sim, principalmente por causa da fachada. Mandamos uma ficha com o local da condensadora e o tipo de suporte para você levar ao síndico.</p>
+          </details>
+          <details>
+            <summary>De quanto em quanto tempo precisa limpar?</summary>
+            <p>Em casa, a cada 6 meses. Em comércio com o aparelho ligado o dia todo, a cada 3 meses. O filtro você mesmo lava a cada 15 dias.</p>
+          </details>
+          <details>
+            <summary>A calculadora substitui a visita?</summary>
+            <p>Não. Ela acerta a maioria dos casos de quarto e sala. Pé-direito alto, laje sem forro ou parede de vidro mudam a conta, e isso a visita confirma.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div>
+        <p class="rodape-marca"><strong>Frente Fria</strong> Climatização</p>
+        <p>Campinas e região · Segunda a sábado, das 8h às 18h</p>
+      </div>
+      <a class="botao botao-claro" href="#calculo">Calcular e pedir orçamento</a>
+      <p class="rodape-demo">Projeto de portfólio de William Bos. Empresa, preços, prazos e temperaturas são fictícios.</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

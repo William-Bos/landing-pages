@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prumo Fisioterapia · Água Verde, Curitiba</title>
+    <meta name="description" content="Fisioterapia ortopédica, pilates clínico e reabilitação pós-cirúrgica em Curitiba, com o mesmo fisioterapeuta do começo ao fim. Clínica fictícia, página de demonstração." />
+    <meta name="theme-color" content="#1e3a2b" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="demo-faixa" role="note">Página de demonstração. A Prumo Fisioterapia é uma clínica fictícia.</div>
+
+    <header class="topo">
+      <a class="marca" href="#" aria-label="Prumo Fisioterapia, início">
+        <svg viewBox="0 0 24 32" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="17" stroke="currentColor" stroke-width="2" /><path d="M12 17 L19 24 L12 31 L5 24 Z" fill="currentColor" /></svg>
+        <span>Prumo <em>Fisioterapia</em></span>
+      </a>
+      <nav class="topo-links" aria-label="Seções">
+        <a href="#onde-doi">Onde dói</a>
+        <a href="#tratamento">Como é o tratamento</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#valores">Valores</a>
+      </nav>
+      <a class="botao botao-verde topo-botao" href="#onde-doi">Ver horários</a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="titulo">
+        <div class="hero-texto">
+          <h1 id="titulo">Fisioterapia com o mesmo fisioterapeuta do começo ao fim</h1>
+          <p class="hero-sub">Sessões individuais de 50 minutos no Água Verde, em Curitiba. A cada 4 sessões a gente mede de novo e mostra para você o quanto avançou.</p>
+          <ul class="hero-fatos">
+            <li><strong>50 min</strong> só com você, sem dividir o horário</li>
+            <li><strong>4 sessões</strong> entre uma reavaliação e outra</li>
+            <li><strong>Recibo e relatório</strong> para pedir reembolso do plano</li>
+          </ul>
+        </div>
+
+        <div class="placa" id="onde-doi">
+          <div class="placa-topo">
+            <h2>Onde dói?</h2>
+            <p>Toque na região. A gente mostra quem cuida disso e os próximos horários livres.</p>
+          </div>
+          <div class="placa-corpo">
+            <div class="corpo" role="group" aria-label="Regiões do corpo">
+              <svg viewBox="0 0 200 420" aria-hidden="true" class="pictograma">
+                <circle cx="100" cy="38" r="24" />
+                <rect x="66" y="74" width="68" height="132" rx="22" />
+                <path d="M62 92 L44 170 L34 236" />
+                <path d="M138 92 L156 170 L166 236" />
+                <path d="M84 196 L82 300 L78 388" />
+                <path d="M116 196 L118 300 L122 388" />
+              </svg>
+              <button class="ponto" type="button" data-regiao="cervical" style="--x: 50%; --y: 16.5%"><span>Pescoço</span></button>
+              <button class="ponto" type="button" data-regiao="ombro" style="--x: 69%; --y: 22%"><span>Ombro</span></button>
+              <button class="ponto" type="button" data-regiao="lombar" style="--x: 50%; --y: 38%"><span>Costas</span></button>
+              <button class="ponto" type="button" data-regiao="punho" style="--x: 17%; --y: 55%"><span>Punho e mão</span></button>
+              <button class="ponto" type="button" data-regiao="quadril" style="--x: 40%; --y: 49%"><span>Quadril</span></button>
+              <button class="ponto" type="button" data-regiao="joelho" style="--x: 59%; --y: 71.5%"><span>Joelho</span></button>
+              <button class="ponto" type="button" data-regiao="tornozelo" style="--x: 39%; --y: 90%"><span>Tornozelo e pé</span></button>
+            </div>
+            <div class="rota" aria-live="polite">
+              <p class="rota-aqui">Você está aqui: <strong id="rota-regiao">Costas</strong></p>
+              <h3 id="rota-tratamento">Fisioterapia ortopédica e pilates clínico</h3>
+              <p class="rota-quem" id="rota-quem">Com Rafael Kowalski</p>
+              <p class="rota-texto" id="rota-texto"></p>
+              <p class="rota-rotulo" id="horarios-rotulo">Próximos horários livres</p>
+              <div class="horarios" id="horarios" role="radiogroup" aria-labelledby="horarios-rotulo"></div>
+              <a class="botao botao-claro" id="reservar" href="#" target="_blank" rel="noopener">Reservar pelo WhatsApp</a>
+              <button class="pos-op" type="button" data-regiao="posop">Estou me recuperando de uma cirurgia</button>
+            </div>
+          </div>
+          <p class="placa-nota">Horários fictícios, gerados a partir da data de hoje. A reserva abre o WhatsApp com a mensagem pronta e, nesta demonstração, você escolhe o contato.</p>
+        </div>
+      </section>
+
+      <section class="secao" id="tratamento" aria-labelledby="tratamento-titulo">
+        <div class="secao-cabeca">
+          <h2 id="tratamento-titulo">Como é o tratamento</h2>
+          <p>Cada etapa tem um objetivo que dá para medir: quanto o joelho dobra, quanto tempo você fica sentado sem dor, quantos degraus sobe. Se o número não mexe, a gente muda o plano.</p>
+        </div>
+        <ol class="trilha">
+          <li>
+            <span class="marco">Sessão 1</span>
+            <h3>Avaliação</h3>
+            <p>Conversa sobre a dor, testes de movimento e as primeiras medidas. Você sai com o plano por escrito.</p>
+          </li>
+          <li>
+            <span class="marco">Sessões 2 a 4</span>
+            <h3>Aliviar</h3>
+            <p>Terapia manual e exercícios leves para baixar a dor e devolver movimento.</p>
+          </li>
+          <li class="trilha-medida">
+            <span class="marco">Sessão 4</span>
+            <h3>Primeira medição</h3>
+            <p>Repetimos os testes da avaliação e comparamos com você, número por número.</p>
+          </li>
+          <li>
+            <span class="marco">Sessões 5 a 8</span>
+            <h3>Fortalecer</h3>
+            <p>Carga progressiva, pilates clínico e o treino do gesto que você precisa: correr, carregar o filho, trabalhar sentado.</p>
+          </li>
+          <li class="trilha-medida">
+            <span class="marco">Sessão 8</span>
+            <h3>Segunda medição</h3>
+            <p>Se as metas foram batidas, planejamos a alta. Se não, ajustamos e dizemos por quê.</p>
+          </li>
+          <li>
+            <span class="marco">Alta</span>
+            <h3>Plano para casa</h3>
+            <p>Uma folha com 4 a 6 exercícios, séries e fotos, e um retorno marcado para 30 dias depois.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="secao secao-equipe" id="equipe" aria-labelledby="equipe-titulo">
+        <div class="secao-cabeca">
+          <h2 id="equipe-titulo">Quem atende</h2>
+          <p>Três fisioterapeutas, cada um com uma área. Você fica com a mesma pessoa até a alta.</p>
+        </div>
+        <ul class="equipe">
+          <li>
+            <h3>Rafael Kowalski</h3>
+            <p class="equipe-area">Coluna, pescoço e postura no trabalho</p>
+            <p>Atende de segunda a sexta, das 7h às 13h. Faz pilates clínico com quem precisa fortalecer depois da fase de dor.</p>
+          </li>
+          <li>
+            <h3>Helena Tozetto</h3>
+            <p class="equipe-area">Joelho, quadril, tornozelo e esporte</p>
+            <p>Atende de segunda a sábado, das 13h às 20h. Trabalha com corredores de rua e com quem voltou a treinar depois de lesão.</p>
+          </li>
+          <li>
+            <h3>Marina Ishikawa</h3>
+            <p class="equipe-area">Ombro, mão e pós-operatório</p>
+            <p>Atende terças, quintas e sábados. Recebe pacientes encaminhados por cirurgião e conversa com a equipe médica quando precisa.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="secao" id="valores" aria-labelledby="valores-titulo">
+        <div class="secao-cabeca">
+          <h2 id="valores-titulo">Valores</h2>
+          <p>Não atendemos por convênio direto. Emitimos recibo e relatório com o código de cada procedimento, que é o que a maioria dos planos pede para reembolsar.</p>
+        </div>
+        <dl class="valores">
+          <div><dt>Avaliação</dt><dd>R$ 180</dd></div>
+          <div><dt>Sessão avulsa</dt><dd>R$ 160</dd></div>
+          <div><dt>Pacote de 10 sessões</dt><dd>R$ 1.400 <small>ou 4× de R$ 350</small></dd></div>
+          <div><dt>Pilates clínico, 2× por semana</dt><dd>R$ 520 <small>por mês</small></dd></div>
+        </dl>
+      </section>
+
+      <section class="secao" id="duvidas" aria-labelledby="duvidas-titulo">
+        <div class="secao-cabeca">
+          <h2 id="duvidas-titulo">Dúvidas comuns</h2>
+        </div>
+        <div class="duvidas">
+          <details>
+            <summary>Preciso de pedido médico?</summary>
+            <p>Para começar, não. Para pedir reembolso, quase todo plano exige. Se você ainda não passou no médico e a avaliação mostrar algo que precisa de exame, a gente avisa e indica.</p>
+          </details>
+          <details>
+            <summary>Quantas sessões vou precisar?</summary>
+            <p>Depende da causa e de há quanto tempo dói. Na avaliação damos uma estimativa, e na sessão 4 você já sabe se ela está se confirmando.</p>
+          </details>
+          <details>
+            <summary>Que roupa levo?</summary>
+            <p>Roupa de ginástica ou bermuda e camiseta. Para joelho e quadril, bermuda ajuda bastante.</p>
+          </details>
+          <details>
+            <summary>Posso remarcar?</summary>
+            <p>Pode, avisando até 12 horas antes. Com menos tempo que isso, a sessão é contada.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="rodape-linha">
+        <p class="rodape-marca">Prumo <em>Fisioterapia</em></p>
+        <p>Água Verde, Curitiba · Segunda a sexta, 7h às 20h · Sábado, 8h às 13h</p>
+      </div>
+      <p class="rodape-demo">Projeto de portfólio de William Bos. Clínica, profissionais, horários e valores são fictícios. O conteúdo não substitui consulta com profissional de saúde.</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

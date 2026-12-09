@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Razão Contabilidade · MEI e pequenas empresas em Belo Horizonte</title>
+    <meta name="description" content="Contabilidade para MEI e pequenas empresas em Belo Horizonte, com mensalidade publicada. Simule se o seu faturamento ainda cabe no MEI. Escritório fictício, página de demonstração." />
+    <meta name="theme-color" content="#1f1d1a" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="demo-faixa" role="note">Página de demonstração. A Razão Contabilidade é um escritório fictício.</div>
+
+    <header class="topo">
+      <a class="marca" href="#" aria-label="Razão Contabilidade, início">
+        <span class="marca-r" aria-hidden="true">R</span>
+        <span>Razão <span class="marca-leve">Contabilidade</span></span>
+      </a>
+      <nav class="topo-links" aria-label="Seções">
+        <a href="#simulador">Simular limite do MEI</a>
+        <a href="#planos">Mensalidades</a>
+        <a href="#relatorio">Relatório do mês</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="botao botao-tinta topo-botao" href="#simulador">Fazer a conta</a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="titulo">
+        <div class="hero-texto">
+          <h1 id="titulo">Seu faturamento ainda cabe no MEI?</h1>
+          <p class="hero-sub">Faça a conta com as regras de 2026. Se não couber, você já sabe quanto vai pagar e quando muda, e a gente cuida da migração para o Simples Nacional.</p>
+
+          <form class="simulador" id="simulador" aria-label="Simulador do limite do MEI" novalidate>
+            <div class="campo">
+              <label for="faturado">Quanto você faturou em 2026 até agora</label>
+              <div class="campo-dinheiro">
+                <span aria-hidden="true">R$</span>
+                <input id="faturado" name="faturado" inputmode="numeric" autocomplete="off" value="68.400" aria-describedby="faturado-ajuda" />
+              </div>
+              <p class="ajuda" id="faturado-ajuda">Some todas as notas e vendas sem nota, de janeiro até o fim do mês passado.</p>
+            </div>
+
+            <div class="campo-dupla">
+              <div class="campo">
+                <label for="media">Média por mês daqui pra frente</label>
+                <div class="campo-dinheiro">
+                  <span aria-hidden="true">R$</span>
+                  <input id="media" name="media" inputmode="numeric" autocomplete="off" value="7.500" />
+                </div>
+              </div>
+              <div class="campo">
+                <label for="atividade">O que você vende</label>
+                <select id="atividade" name="atividade">
+                  <option value="servicos">Serviços</option>
+                  <option value="comercio">Produtos (comércio ou indústria)</option>
+                  <option value="ambos">Os dois</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="campo">
+              <label for="abertura">Quando abriu o MEI</label>
+              <select id="abertura" name="abertura">
+                <option value="antes">Antes de 2026</option>
+              </select>
+            </div>
+          </form>
+        </div>
+
+        <div class="comprovante-area">
+          <div class="maquininha" aria-hidden="true"></div>
+          <article class="comprovante" id="comprovante" aria-live="polite" aria-label="Resultado da simulação">
+            <header>
+              <p class="cp-titulo">Razão Contabilidade</p>
+              <p>Simulação de enquadramento MEI</p>
+              <p id="cp-data"></p>
+            </header>
+            <dl class="cp-linhas" id="cp-linhas"></dl>
+            <div class="cp-situacao" id="cp-situacao"></div>
+            <p class="cp-explica" id="cp-explica"></p>
+            <p class="cp-rodape">Estimativa com as regras de 2026. Não substitui a análise de um contador.</p>
+          </article>
+          <a class="botao botao-tinta" id="enviar" href="#" target="_blank" rel="noopener">Mandar esta conta para um contador</a>
+          <p class="nota-demo">Abre o WhatsApp com os números já escritos. Nesta demonstração, você escolhe o contato.</p>
+        </div>
+      </section>
+
+      <section class="secao" id="planos" aria-labelledby="planos-titulo">
+        <div class="secao-cabeca">
+          <h2 id="planos-titulo">Mensalidades</h2>
+          <p>Preço fixo por mês, sem taxa extra por nota emitida. O valor muda só se a sua empresa mudar de faixa de faturamento, e a gente avisa um mês antes.</p>
+        </div>
+        <table class="planos">
+          <thead>
+            <tr><th scope="col">Para quem</th><th scope="col">O que fazemos</th><th scope="col" class="num">Por mês</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">MEI<small>Até R$ 81 mil por ano</small></th>
+              <td>Guia do DAS todo mês no seu WhatsApp, declaração anual e conferência das notas emitidas</td>
+              <td class="num">R$ 89</td>
+            </tr>
+            <tr>
+              <th scope="row">ME de serviços<small>Simples Nacional, até R$ 30 mil por mês</small></th>
+              <td>Impostos, pró-labore, folha com até 2 funcionários, declarações e o relatório do mês</td>
+              <td class="num">R$ 390</td>
+            </tr>
+            <tr>
+              <th scope="row">ME de comércio<small>Simples Nacional, até R$ 50 mil por mês</small></th>
+              <td>Tudo do plano de serviços, mais conferência de estoque e das notas de compra</td>
+              <td class="num">R$ 450</td>
+            </tr>
+            <tr>
+              <th scope="row">Saída do MEI<small>Pagamento único</small></th>
+              <td>Migração para ME, cálculo do DAS complementar e novo cadastro na prefeitura</td>
+              <td class="num">R$ 600</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="secao secao-relatorio" id="relatorio" aria-labelledby="relatorio-titulo">
+        <div class="relatorio-texto">
+          <h2 id="relatorio-titulo">Uma página por mês, com os três números que importam</h2>
+          <p>Todo dia 10 você recebe um resumo do mês anterior. Ele cabe na tela do celular e responde o que todo dono de empresa pergunta ao contador.</p>
+          <ul class="relatorio-lista">
+            <li><strong>Quanto entrou.</strong> Somado das notas e das vendas que você informou.</li>
+            <li><strong>Quanto foi de imposto.</strong> Com a guia paga e o vencimento da próxima.</li>
+            <li><strong>Quanto falta para o limite.</strong> Do MEI, ou da próxima faixa do Simples, com a data provável em que você chega lá.</li>
+          </ul>
+        </div>
+        <figure class="relatorio-exemplo">
+          <div class="rel-folha">
+            <p class="rel-cabeca">Outubro de 2026 · Estúdio Ipê Design (exemplo)</p>
+            <div class="rel-num"><span>Entrou</span><strong>R$ 21.480</strong><small>+ R$ 2.130 sobre setembro</small></div>
+            <div class="rel-num"><span>Imposto</span><strong>R$ 1.288,80</strong><small>Simples Nacional, 6% · vence 20/11</small></div>
+            <div class="rel-num"><span>Falta para a próxima faixa</span><strong>R$ 38.700</strong><small>No ritmo atual, em março de 2027</small></div>
+          </div>
+          <figcaption>Empresa e números de exemplo.</figcaption>
+        </figure>
+      </section>
+
+      <section class="secao" id="duvidas" aria-labelledby="duvidas-titulo">
+        <div class="secao-cabeca">
+          <h2 id="duvidas-titulo">Dúvidas comuns</h2>
+        </div>
+        <div class="duvidas">
+          <details>
+            <summary>MEI precisa de contador?</summary>
+            <p>Não é obrigatório. Muita gente contrata para não esquecer o DAS, não errar a declaração anual e ser avisado antes de estourar o limite. Se você se organiza bem sozinho, o simulador acima já ajuda.</p>
+          </details>
+          <details>
+            <summary>Passei do limite. Vou ter multa?</summary>
+            <p>Se passou até 20% (até R$ 97.200 no ano), você paga um DAS complementar sobre o que excedeu e vira ME em janeiro. Se passou mais que isso, o desenquadramento vale desde janeiro do ano em que estourou e os impostos do ano inteiro são recalculados. Multa vem quando a mudança não é comunicada.</p>
+          </details>
+          <details>
+            <summary>Abri o MEI no meio do ano. O limite é o mesmo?</summary>
+            <p>Não. No ano de abertura o limite é de R$ 6.750 vezes o número de meses em que a empresa existiu, contando o mês de abertura. O simulador já faz essa conta.</p>
+          </details>
+          <details>
+            <summary>Como mudo de contador?</summary>
+            <p>Você pede os documentos ao contador atual e a gente faz o resto: confere as últimas declarações, assume as senhas e avisa os órgãos. Leva de 15 a 30 dias e você não fica sem guia nenhum mês.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="rodape-linha">
+        <p class="rodape-marca">Razão <span class="marca-leve">Contabilidade</span></p>
+        <p>Savassi, Belo Horizonte · Segunda a sexta, das 8h30 às 17h30</p>
+      </div>
+      <p class="rodape-demo">Projeto de portfólio de William Bos. Escritório, preços e empresa do exemplo são fictícios. Valores do DAS e limites do MEI conforme divulgação oficial de janeiro de 2026.</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
