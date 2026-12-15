@@ -1,37 +1,29 @@
-# Landing pages de negócios locais
+# Landing pages para negócios locais
 
-Três landing pages de demonstração, cada uma para um tipo de cliente que contrata site no Brasil: clínica, escritório e serviço local. As empresas são fictícias.
+Três páginas de venda para tipos de negócio que mais contratam site: serviço local, clínica e escritório. Cada uma tem uma ferramenta que funciona de verdade e leva o visitante a chamar no WhatsApp ou marcar horário.
 
-Cada página tem uma ferramenta que funciona de verdade, porque página bonita sem lógica qualquer modelo pronto entrega:
+![Frente Fria Climatização](docs/prints/1-frente-fria-desktop.png)
 
-| Página | Negócio fictício | Ferramenta |
+| Página | Negócio | Ferramenta |
 |---|---|---|
-| [`frente-fria-climatizacao`](frente-fria-climatizacao) | Instalação de ar-condicionado em Campinas | Calculadora de BTUs que monta o pedido de orçamento no WhatsApp |
-| [`prumo-fisioterapia`](prumo-fisioterapia) | Clínica de fisioterapia em Curitiba | "Onde dói?": toca na região do corpo e vê quem atende e os horários livres |
-| [`razao-contabilidade`](razao-contabilidade) | Contabilidade para MEI em Belo Horizonte | Simulador do limite do MEI com as regras de 2026 (limite, tolerância de 20%, DAS) |
+| Frente Fria | Instalação de ar-condicionado | Calculadora de BTUs que já monta o pedido de orçamento no WhatsApp |
+| Prumo | Clínica de fisioterapia | "Onde dói?": toca na região do corpo e vê quem atende e os horários livres |
+| Razão | Contabilidade para MEI | Simulador do limite do MEI com as regras de 2026 |
 
-## Como cada visual foi decidido
+| Prumo Fisioterapia | Razão Contabilidade |
+|---|---|
+| ![Prumo](docs/prints/2-prumo-joelho-selecionado.png) | ![Razão](docs/prints/3-razao-passou-do-limite.png) |
 
-Nenhuma página parte de template. Cada uma pega um objeto que o cliente daquele negócio conhece de cor e constrói a página em cima dele:
+## Sem cara de modelo pronto
+Cada visual parte de algo que o cliente daquele negócio conhece de cor:
+- **Frente Fria**: o mapa da previsão do tempo; a calculadora é a "previsão para o seu cômodo".
+- **Prumo**: a placa de início de trilha ("você está aqui"); o tratamento vira uma trilha com marcos.
+- **Razão**: o comprovante da maquininha; o resultado sai num cupom de papel.
 
-- **Frente Fria**: o mapa da previsão do tempo da TV. A área atendida vira um mapa de calor por bairro, cortado por uma frente fria, e a calculadora é a "previsão para o seu cômodo".
-- **Prumo**: a placa de início de trilha de parque ("você está aqui"). O tratamento é uma trilha com marcos de medição a cada 4 sessões.
-- **Razão**: o comprovante da maquininha. O resultado do simulador sai impresso num cupom de papel térmico.
+Páginas leves, que abrem rápido no celular. Mais prints em [docs/prints](docs/prints).
 
-## Stack
+**Tecnologias:** HTML, CSS e JavaScript.
 
-HTML, CSS e JavaScript puro, com Vite para o build e fontes servidas pelo próprio site (Archivo, Schibsted Grotesk, IBM Plex). Sem framework: a página abre rápido no celular.
+> Demonstração: as três empresas são fictícias.
 
-```bash
-cd frente-fria-climatizacao   # ou prumo-fisioterapia, razao-contabilidade
-npm install
-npm run dev
-```
-
-## Deploy na Vercel
-
-Cada pasta é um projeto separado na Vercel, ligado a este mesmo repositório. Em **Add New → Project**, escolha o repositório e em **Root Directory** aponte para a pasta da página. A Vercel reconhece o Vite sozinha.
-
-## Prints
-
-Em [`docs/prints`](docs/prints).
+<sub>Documentação técnica: [docs/TECNICO.md](docs/TECNICO.md)</sub>
